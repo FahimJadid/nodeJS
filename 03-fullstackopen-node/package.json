@@ -11,7 +11,7 @@
   "author": "jadid",
   "license": "ISC",
   "dependencies": {
-    "express": "^4.18.2"
+    "express": "^5.2.1"
   },
   "devDependencies": {
     "nodemon": "^2.0.22"
